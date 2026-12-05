@@ -1,3 +1,5 @@
+## 06-Protected Process Light(PPL)
+
 The original Protected Process (PP) model was primarily designed to protect DRM-related media content. However, Windows eventually needed similar protection mechanisms for other security-critical components, including authentication services, anti-malware software, and core operating-system processes.
 
 To address these requirements, Microsoft introduced **Protected Process Light (PPL)** in Windows 8.1 and Windows Server 2012 R2.

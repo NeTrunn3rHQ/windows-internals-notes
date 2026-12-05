@@ -1,3 +1,5 @@
+## 07-Third-party PPL support
+
 Protected Process Light is not limited to components developed by Microsoft. Windows also provides a mechanism that allows approved third-party anti-malware vendors to run their security services as PPL processes.
 
 This is important because anti-malware software is itself a high-value target. If malware can compromise or disable the anti-malware service, it may be able to operate without being detected.
